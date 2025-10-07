@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="az">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="assets/css/register.css">
+</head>
+
+<body>
+    <div class="form-container">
+        <h2>QEYDİYYAT</h2>
+        <form id="registerForm">
+            <input type="text" id="username" placeholder="Ad" required>
+            <input type="text" id="usersurname" placeholder="Soyad" required>
+            <input type="email" id="email" placeholder="Email" required>
+            <input type="password" id="password" placeholder="Şifrə" required>
+            <input type="password" id="confirmPassword" placeholder="Şifrəni təkrar daxil edin" required>
+            <button type="submit">Qeydiyyatdan keç</button>
+        </form>
+        <p>Hesabınız var? <a href="login.html">Daxil olun</a></p>
+        <div id="registerMessage"></div>
+    </div>
+
+    <script src="assets/js/register.js"></script>
+</body>
+
+</html>
